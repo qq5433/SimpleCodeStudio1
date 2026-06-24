@@ -1,0 +1,29 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Тёмная тема с красивыми цветами -->
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#1E1E1E"/>
+    <SolidColorBrush x:Key="ForegroundBrush" Color="#D4D4D4"/>
+    <SolidColorBrush x:Key="EditorBackground" Color="#1E1E1E"/>
+    <SolidColorBrush x:Key="LineNumberBackground" Color="#2D2D2D"/>
+    <SolidColorBrush x:Key="LineNumberForeground" Color="#858585"/>
+    <SolidColorBrush x:Key="ButtonBackground" Color="#3D3D3D"/>
+    <SolidColorBrush x:Key="BorderColor" Color="#444444"/>
+    <SolidColorBrush x:Key="OutputBackground" Color="#1E1E1E"/>
+    <SolidColorBrush x:Key="OutputForeground" Color="#D4D4D4"/>
+
+    <!-- Цвета для подсветки (тёмная тема - розовый, фиолетовый, бирюзовый) -->
+    <SolidColorBrush x:Key="KeywordColor" Color="#FF79C6"/>
+    <!-- Розовый -->
+    <SolidColorBrush x:Key="StringColor" Color="#F1FA8C"/>
+    <!-- Жёлтый -->
+    <SolidColorBrush x:Key="CommentColor" Color="#6272A4"/>
+    <!-- Фиолетовый -->
+    <SolidColorBrush x:Key="NumberColor" Color="#BD93F9"/>
+    <!-- Светло-фиолетовый -->
+    <SolidColorBrush x:Key="OperatorColor" Color="#FF79C6"/>
+    <!-- Розовый -->
+
+</ResourceDictionary>
+
+

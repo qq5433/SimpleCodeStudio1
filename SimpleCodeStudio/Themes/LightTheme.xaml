@@ -1,0 +1,22 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Светлая тема -->
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="ForegroundBrush" Color="#000000"/>
+    <SolidColorBrush x:Key="EditorBackground" Color="#FAFAFA"/>
+    <SolidColorBrush x:Key="LineNumberBackground" Color="#F0F0F0"/>
+    <SolidColorBrush x:Key="LineNumberForeground" Color="#888888"/>
+    <SolidColorBrush x:Key="ButtonBackground" Color="#E0E0E0"/>
+    <SolidColorBrush x:Key="BorderColor" Color="#CCCCCC"/>
+    <SolidColorBrush x:Key="OutputBackground" Color="#FAFAFA"/>
+    <SolidColorBrush x:Key="OutputForeground" Color="#000000"/>
+
+    <!-- Цвета для подсветки (светлая тема) -->
+    <SolidColorBrush x:Key="KeywordColor" Color="#0000FF"/>
+    <SolidColorBrush x:Key="StringColor" Color="#A31515"/>
+    <SolidColorBrush x:Key="CommentColor" Color="#008000"/>
+    <SolidColorBrush x:Key="NumberColor" Color="#0000FF"/>
+    <SolidColorBrush x:Key="OperatorColor" Color="#0000FF"/>
+
+</ResourceDictionary>
